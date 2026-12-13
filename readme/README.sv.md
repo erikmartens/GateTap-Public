@@ -129,14 +129,12 @@ Läs hela [integritetspolicyn](../legal/sv/privacy-policy.sv.md) och [användarv
 
 ---
 
-## Kontakt
-
-För support, kompatibilitetsfrågor eller feedback:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Ansvarsfriskrivning
 
 GateTap är en oberoende app och är inte kopplad till eller godkänd av någon tillverkare av passerkontrollhårdvara.
+
+---
+
+## Kontakt
+
+För frågor, kontakta: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

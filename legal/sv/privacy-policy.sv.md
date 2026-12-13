@@ -54,3 +54,7 @@ GateTap interagerar med tredje parts hårdvarusystem. Säkerheten och beteendet 
 ## 8. Ändringar
 Denna integritetspolicy kan komma att uppdateras i framtiden. Ändringar kommer att återspeglas i appen.
 
+## Kontakt
+
+För frågor, kontakta: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

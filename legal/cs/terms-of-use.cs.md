@@ -55,3 +55,7 @@ Developer nenese odpovědnost za žádné škody způsobené:
 ## 7. Změny
 Tyto Podmínky mohou být čas od času aktualizovány. Další používání aplikace znamená přijetí aktualizovaných podmínek.
 
+## Kontakt
+
+V případě dotazů kontaktujte: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

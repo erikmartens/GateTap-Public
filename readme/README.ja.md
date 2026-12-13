@@ -127,14 +127,12 @@ GateTapは次を外部サーバーへ送信しません:
 
 ---
 
-## 連絡先
-
-サポート、互換性に関する質問、フィードバックはこちらまで:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## 免責事項
 
 GateTapは独立したアプリであり、いかなるアクセス制御ハードウェアメーカーとも提携しておらず、承認も受けていません。
+
+---
+
+## 連絡先
+
+ご質問がある場合は、[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com) までお問い合わせください。

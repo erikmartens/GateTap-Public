@@ -127,14 +127,12 @@ Tam [Gizlilik Politikası](../legal/tr/privacy-policy.tr.md)nı ve [Kullanım Ko
 
 ---
 
-## İletişim
-
-Destek, uyumluluk soruları veya geri bildirim için:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Sorumluluk reddi
 
 GateTap bağımsız bir uygulamadır ve herhangi bir erişim kontrol donanımı üreticisiyle bağlantılı veya onlar tarafından onaylanmış değildir.
+
+---
+
+## İletişim
+
+Sorularınız için iletişim kurun: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

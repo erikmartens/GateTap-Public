@@ -129,14 +129,12 @@ Baca [Dasar Privasi](../legal/ms/privacy-policy.ms.md) dan [Terma Penggunaan](..
 
 ---
 
-## Hubungi
-
-Untuk sokongan, soalan keserasian atau maklum balas:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Penafian
 
 GateTap ialah aplikasi bebas dan tidak bergabung dengan atau disokong oleh mana-mana pengeluar perkakasan kawalan akses.
+
+---
+
+## Hubungi
+
+Untuk pertanyaan, hubungi: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

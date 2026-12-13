@@ -129,14 +129,12 @@ Có thể tắt báo cáo sự cố tùy chọn bất cứ lúc nào.
 
 ---
 
-## Liên hệ
-
-Để được hỗ trợ, hỏi về khả năng tương thích hoặc gửi phản hồi:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Tuyên bố miễn trừ trách nhiệm
 
 GateTap là một ứng dụng độc lập và không liên kết hoặc được chứng thực bởi bất kỳ nhà sản xuất phần cứng kiểm soát ra vào nào.
+
+---
+
+## Liên hệ
+
+Nếu có thắc mắc, hãy liên hệ: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

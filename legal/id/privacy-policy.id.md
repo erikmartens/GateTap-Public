@@ -54,3 +54,7 @@ GateTap berinteraksi dengan sistem perangkat keras pihak ketiga. Keamanan dan pe
 ## 8. Perubahan
 Kebijakan Privasi ini mungkin diperbarui di masa mendatang. Perubahan akan terlihat di Aplikasi.
 
+## Kontak
+
+Untuk pertanyaan, hubungi: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

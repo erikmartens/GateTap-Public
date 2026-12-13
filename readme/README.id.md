@@ -129,14 +129,12 @@ Baca [Kebijakan Privasi](../legal/id/privacy-policy.id.md) dan [Ketentuan Penggu
 
 ---
 
-## Kontak
-
-Untuk dukungan, pertanyaan kompatibilitas, atau masukan:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Penafian
 
 GateTap adalah aplikasi independen dan tidak berafiliasi dengan atau didukung oleh produsen perangkat keras kontrol akses mana pun.
+
+---
+
+## Kontak
+
+Untuk pertanyaan, hubungi: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

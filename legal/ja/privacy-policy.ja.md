@@ -54,3 +54,7 @@ GateTap はサードパーティのハードウェア システムと対話し�
 ## 8. 変更点
 このプライバシーポリシーは将来更新される可能性があります。変更はアプリに反映されます。
 
+## 連絡先
+
+ご質問がある場合は、[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com) までお問い合わせください。
+

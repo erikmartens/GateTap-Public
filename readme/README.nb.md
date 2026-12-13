@@ -129,14 +129,12 @@ Les hele [personvernerklæringen](../legal/nb/privacy-policy.nb.md) og [bruksvil
 
 ---
 
-## Kontakt
-
-For støtte, kompatibilitetsspørsmål eller tilbakemelding:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Ansvarsfraskrivelse
 
 GateTap er en uavhengig app og er ikke tilknyttet eller godkjent av noen produsent av adgangskontrollmaskinvare.
+
+---
+
+## Kontakt
+
+For spørsmål, kontakt: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

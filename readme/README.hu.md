@@ -129,14 +129,12 @@ Olvasd el a teljes [adatvédelmi szabályzatot](../legal/hu/privacy-policy.hu.md
 
 ---
 
-## Kapcsolat
-
-Támogatásért, kompatibilitási kérdésekért vagy visszajelzésért:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Jogi nyilatkozat
 
 A GateTap független alkalmazás, és nem áll kapcsolatban, illetve nem rendelkezik jóváhagyással egyetlen beléptető hardvergyártótól sem.
+
+---
+
+## Kapcsolat
+
+Kérdéseivel forduljon a következőhöz: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

@@ -129,14 +129,12 @@ GateTap नहीं भेजता:
 
 ---
 
-## संपर्क
-
-सहायता, संगतता प्रश्नों या प्रतिक्रिया के लिए:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## अस्वीकरण
 
 GateTap एक स्वतंत्र ऐप है और किसी भी एक्सेस कंट्रोल हार्डवेयर निर्माता से संबद्ध या समर्थित नहीं है।
+
+---
+
+## संपर्क करें
+
+प्रश्नों के लिए संपर्क करें: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

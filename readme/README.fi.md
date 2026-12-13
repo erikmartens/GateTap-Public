@@ -129,14 +129,12 @@ Lue koko [tietosuojakäytäntö](../legal/fi/privacy-policy.fi.md) ja [käyttöe
 
 ---
 
-## Yhteystiedot
-
-Tukea, yhteensopivuuskysymyksiä tai palautetta varten:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Vastuuvapauslauseke
 
 GateTap on itsenäinen sovellus, eikä se ole sidoksissa mihinkään kulunvalvontalaitteiston valmistajaan tai näiden hyväksymä.
+
+---
+
+## Ota yhteyttä
+
+Jos sinulla on kysyttävää, ota yhteyttä: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

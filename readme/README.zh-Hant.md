@@ -127,14 +127,12 @@ GateTap 不會將以下內容傳送到外部伺服器：
 
 ---
 
-## 聯絡方式
-
-如需支援、相容性問題或意見回饋：
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## 免責聲明
 
 GateTap 是獨立應用程式，未與任何門禁硬體製造商有關聯，也未獲其背書。
+
+---
+
+## 聯絡
+
+如有問題，請聯絡：[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

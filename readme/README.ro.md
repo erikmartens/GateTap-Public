@@ -129,14 +129,12 @@ Citește [Politica de confidențialitate](../legal/ro/privacy-policy.ro.md) și 
 
 ---
 
-## Contact
-
-Pentru suport, întrebări de compatibilitate sau feedback:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Declinare de responsabilitate
 
 GateTap este o aplicație independentă și nu este afiliată cu sau susținută de niciun producător de hardware pentru controlul accesului.
+
+---
+
+## Contact
+
+Pentru întrebări, contactați: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

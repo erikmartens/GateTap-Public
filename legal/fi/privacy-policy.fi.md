@@ -54,3 +54,7 @@ GateTap on vuorovaikutuksessa kolmannen osapuolen laitteistojärjestelmien kanss
 ## 8. Muutokset
 Tätä tietosuojakäytäntöä voidaan päivittää tulevaisuudessa. Muutokset näkyvät sovelluksessa.
 
+## Ota yhteyttä
+
+Jos sinulla on kysyttävää, ota yhteyttä: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

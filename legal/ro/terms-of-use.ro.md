@@ -55,3 +55,7 @@ Dezvoltatorul nu va fi răspunzător pentru nicio daune care decurg din:
 ## 7. Schimbări
 Acești Termeni pot fi actualizați din când în când. Utilizarea continuă a Aplicației reprezintă acceptarea Termenilor actualizați.
 
+## Contact
+
+Pentru întrebări, contactați: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

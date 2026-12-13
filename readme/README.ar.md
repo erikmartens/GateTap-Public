@@ -129,14 +129,12 @@ GateTap مخصص للمستخدمين ذوي الخبرة التقنية ويت�
 
 ---
 
-## الاتصال
-
-للدعم أو أسئلة التوافق أو الملاحظات:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## إخلاء المسؤولية
 
 GateTap تطبيق مستقل وغير تابع لأي شركة مصنعة لأجهزة التحكم في الوصول ولا معتمد منها.
+
+---
+
+## اتصل
+
+للأسئلة، اتصل بـ: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
