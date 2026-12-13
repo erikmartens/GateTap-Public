@@ -54,3 +54,7 @@ GateTap tương tác với hệ thống phần cứng của bên thứ ba. Tính
 ## 8. Thay đổi
 Chính sách quyền riêng tư này có thể được cập nhật trong tương lai. Những thay đổi sẽ được phản ánh trong Ứng dụng.
 
+## Liên hệ
+
+Nếu có thắc mắc, hãy liên hệ: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

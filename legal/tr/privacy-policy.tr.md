@@ -54,3 +54,7 @@ GateTap üçüncü taraf donanım sistemleriyle etkileşime girer. Bu sistemleri
 ## 8. Değişiklikler
 Bu Gizlilik Politikası gelecekte güncellenebilir. Değişiklikler Uygulamaya yansıtılacaktır.
 
+## İletişim
+
+Sorularınız için iletişim kurun: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

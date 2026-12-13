@@ -54,3 +54,7 @@ GateTap spolupracuje s hardwarovými systémy třetích stran. Zabezpečení a c
 ## 8. Změny
 Tyto zásady ochrany osobních údajů mohou být v budoucnu aktualizovány. Změny se projeví v aplikaci.
 
+## Kontakt
+
+V případě dotazů kontaktujte: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

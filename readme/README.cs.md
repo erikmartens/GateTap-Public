@@ -129,14 +129,12 @@ Přečtěte si úplné [Zásady ochrany osobních údajů](../legal/cs/privacy-p
 
 ---
 
-## Kontakt
-
-Pro podporu, dotazy ke kompatibilitě nebo zpětnou vazbu:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Prohlášení
 
 GateTap je nezávislá aplikace a není přidružena k žádnému výrobci hardwaru pro kontrolu přístupu ani jím podporována.
+
+---
+
+## Kontakt
+
+V případě dotazů kontaktujte: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

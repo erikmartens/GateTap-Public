@@ -129,14 +129,12 @@ Prečítajte si celé [zásady ochrany osobných údajov](../legal/sk/privacy-po
 
 ---
 
-## Kontakt
-
-Pre podporu, otázky kompatibility alebo spätnú väzbu:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Vyhlásenie
 
 GateTap je nezávislá aplikácia a nie je pridružená ani schválená žiadnym výrobcom hardvéru kontroly prístupu.
+
+---
+
+## Kontakt
+
+V prípade otázok kontaktujte: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

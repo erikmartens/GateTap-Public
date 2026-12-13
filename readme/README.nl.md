@@ -129,14 +129,12 @@ Lees het volledige [privacybeleid](../legal/nl/privacy-policy.nl.md) en de [gebr
 
 ---
 
-## Contact
-
-Voor ondersteuning, compatibiliteitsvragen of feedback:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Disclaimer
 
 GateTap is een onafhankelijke app en is niet gelieerd aan of goedgekeurd door enige fabrikant van toegangscontrolehardware.
+
+---
+
+## Contactpersoon
+
+Voor vragen kunt u contact opnemen met: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

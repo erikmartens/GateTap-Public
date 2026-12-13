@@ -129,14 +129,12 @@ GateTap ไม่ส่ง:
 
 ---
 
-## ติดต่อ
-
-สำหรับการสนับสนุน คำถามด้านความเข้ากันได้ หรือข้อเสนอแนะ:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## ข้อจำกัดความรับผิดชอบ
 
 GateTap เป็นแอปอิสระ และไม่มีความเกี่ยวข้องหรือได้รับการรับรองจากผู้ผลิตฮาร์ดแวร์ควบคุมการเข้าออกรายใด
+
+---
+
+## ติดต่อ
+
+หากมีคำถาม โปรดติดต่อ: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

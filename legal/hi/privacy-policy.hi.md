@@ -54,3 +54,7 @@ Firebase उपलब्ध होने पर स्वचालित रि�
 ## 8. Changes
 इस गोपनीयता नीति को भविष्य में अद्यतन किया जा सकता है। परिवर्तन ऐप में दिखाई देंगे.
 
+## संपर्क करें
+
+प्रश्नों के लिए संपर्क करें: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

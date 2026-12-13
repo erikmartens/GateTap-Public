@@ -54,3 +54,7 @@ GateTap interactua amb sistemes de maquinari de tercers. La seguretat i el compo
 ## 8. Canvis
 Aquesta Política de privadesa es pot actualitzar en el futur. Els canvis es reflectiran a l'aplicació.
 
+## Contacte
+
+Per a preguntes, poseu-vos en contacte amb: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

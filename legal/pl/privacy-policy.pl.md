@@ -54,3 +54,7 @@ GateTap współdziała z systemami sprzętowymi innych firm. Bezpieczeństwo i z
 ## 8. Zmiany
 Niniejsza Polityka prywatności może być w przyszłości aktualizowana. Zmiany zostaną odzwierciedlone w Aplikacji.
 
+## Kontakt
+
+W przypadku pytań prosimy o kontakt: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

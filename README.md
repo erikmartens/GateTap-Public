@@ -129,14 +129,12 @@ Read the full [Privacy Policy](legal/en-US/privacy-policy.md) and [Terms of Use]
 
 ---
 
-## Contact
-
-For support, compatibility questions, or feedback:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Disclaimer
 
 GateTap is an independent application and is not affiliated with or endorsed by any access control hardware manufacturer.
+
+---
+
+## Contact
+
+For questions, contact: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

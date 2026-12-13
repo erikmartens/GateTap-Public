@@ -129,14 +129,12 @@ GateTap не отправляет:
 
 ---
 
-## Контакт
-
-Для поддержки, вопросов совместимости или отзывов:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Отказ от ответственности
 
 GateTap является независимым приложением и не связан и не одобрен каким-либо производителем оборудования контроля доступа.
+
+---
+
+## Контакт
+
+По вопросам обращайтесь: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

@@ -54,3 +54,7 @@ GateTap interage com sistemas de hardware de terceiros. A segurança e o comport
 ## 8. Mudanças
 Esta Política de Privacidade poderá ser atualizada no futuro. As alterações serão refletidas no aplicativo.
 
+## Contato
+
+Para dúvidas, entre em contato: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

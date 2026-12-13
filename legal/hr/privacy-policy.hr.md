@@ -54,3 +54,7 @@ GateTap komunicira s hardverskim sustavima trećih strana. Sigurnost i ponašanj
 ## 8. Promjene
 Ova Pravila privatnosti mogu se ažurirati u budućnosti. Promjene će se odraziti na aplikaciju.
 
+## Kontakt
+
+Za pitanja kontaktirajte: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+

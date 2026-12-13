@@ -129,14 +129,12 @@ GateTap לא שולחת:
 
 ---
 
-## יצירת קשר
-
-לתמיכה, שאלות תאימות או משוב:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## כתב ויתור
 
 GateTap היא אפליקציה עצמאית ואינה משויכת או מאושרת על ידי אף יצרן חומרת בקרת גישה.
+
+---
+
+## צור קשר
+
+לשאלות, צור קשר עם: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

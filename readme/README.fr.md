@@ -129,14 +129,12 @@ Lire la [politique de confidentialité](../legal/fr/privacy-policy.fr.md) et les
 
 ---
 
-## Contact
-
-Pour le support, les questions de compatibilité ou les commentaires:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Clause de non-responsabilité
 
 GateTap est une application indépendante et n’est ni affiliée à, ni approuvée par, aucun fabricant de matériel de contrôle d’accès.
+
+---
+
+## Contacter
+
+Pour toute question, contactez : [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

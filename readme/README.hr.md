@@ -129,14 +129,12 @@ Pročitajte cijelu [politiku privatnosti](../legal/hr/privacy-policy.hr.md) i [u
 
 ---
 
-## Kontakt
-
-Za podršku, pitanja o kompatibilnosti ili povratne informacije:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Odricanje od odgovornosti
 
 GateTap je neovisna aplikacija i nije povezana niti odobrena od bilo kojeg proizvođača hardvera za kontrolu pristupa.
+
+---
+
+## Kontakt
+
+Za pitanja kontaktirajte: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

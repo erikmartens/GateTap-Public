@@ -128,14 +128,12 @@ Lies die vollständigen [Datenschutzbestimmungen](../legal/de-DE/privacy-policy.
 
 ---
 
-## Kontakt
-
-Für Support, Kompatibilitätsfragen oder Feedback:
-
-[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
-
----
-
 ## Hinweis
 
 GateTap ist eine unabhängige App und steht in keiner Verbindung zu Herstellern von Zutrittskontrollsystemen.
+
+---
+
+## Kontakt
+
+Bei Fragen kontaktieren Sie: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

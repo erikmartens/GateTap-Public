@@ -54,3 +54,7 @@ GateTap 会与第三方硬件系统交互。这些系统的安全性和行为不
 ## 8. 变更
 本隐私政策将来可能会更新。变更会在 App 中体现。
 
+## 联系
+
+如有问题，请联系：[erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+
