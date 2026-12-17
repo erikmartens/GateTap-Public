@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Terms of Use
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Version:** 1.1  
-**Last updated:** 2026-04-27
+**Version:** 1.2  
+**Last updated:** 2026-12-17
 
 ## 1. Overview
 GateTap ("the App") provides a mobile interface to interact with locally hosted access control systems via your local network.
+
+## 1a. GateTap Premium and App Store billing
+You can unlock GateTap Premium with a one-time purchase. There are no recurring charges. The App Store shows the price and purchase terms before you confirm. Apple charges the payment method associated with your Apple Account.
+
+To [restore your purchase](https://support.apple.com/108096), sign in with the same Apple Account you used to buy Premium. On the Premium screen in GateTap, tap **Restore Purchases**.
+
+GateTap verifies your purchase with the App Store. If Apple revokes the purchase, your Premium access ends. Your statutory rights remain unaffected.
 
 ## 2. No Affiliation
 GateTap is an independent application and is not affiliated with, endorsed by, or connected to any hardware manufacturer or access control provider.

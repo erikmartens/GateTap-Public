@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Käyttöehdot
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Versio:** 1.1  
-**Viimeksi päivitetty:** 27.4.2026
+**Versio:** 1.2  
+**Viimeksi päivitetty:** 17.12.2026
 
 ## 1. Yleiskatsaus
 GateTap ("sovellus") tarjoaa mobiilirajapinnan vuorovaikutukseen paikallisesti isännöityjen kulunvalvontajärjestelmien kanssa paikallisen verkon kautta.
+
+## 1a. GateTap Premium ja laskutus App Storessa
+Voit avata GateTapin Premium-version käyttöön kertaostoksella ilman toistuvia maksuja. App Store näyttää hinnan ja ostoehdot ennen kuin vahvistat oston. Apple veloittaa maksun Apple-tiliisi liitetyllä maksutavalla.
+
+Voit [palauttaa ostoksesi](https://support.apple.com/108096) kirjautumalla sisään samalla Apple-tilillä, jota käytit ostoon. Napauta GateTapin Premium-versio-näytössä **Palauta ostot**.
+
+GateTap vahvistaa ostoksesi App Storen kautta. Jos Apple peruu oston, oikeutesi käyttää Premium-ominaisuuksia päättyy. Tämä ei vaikuta lakisääteisiin oikeuksiisi.
 
 ## 2. Ei sidoksia
 GateTap on itsenäinen sovellus, eikä se ole sidoksissa mihinkään laitteistovalmistajaan tai kulunvalvontapalveluntarjoajaan, sitä ei tue tai ole liitetty niihin.

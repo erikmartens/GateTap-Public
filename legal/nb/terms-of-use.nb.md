@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Vilkår for bruk
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Versjon:** 1.1  
-**Sist oppdatert:** 2026-04-27
+**Versjon:** 1.2  
+**Sist oppdatert:** 2026-12-17
 
 ## 1. Oversikt
 GateTap ("appen") gir et mobilt grensesnitt for å samhandle med lokalt vertsbaserte tilgangskontrollsystemer via ditt lokale nettverk.
+
+## 1a. GateTap Premium og betaling via App Store
+Du kan låse opp Premium-versjonen av GateTap med et engangskjøp uten løpende kostnader. App Store viser prisen og kjøpsvilkårene før du bekrefter kjøpet. Apple belaster betalingsmåten som er knyttet til Apple-kontoen din.
+
+For å [gjenopprette kjøpet](https://support.apple.com/108096) logger du på med den samme Apple-kontoen som du brukte til kjøpet. Trykk på «**Gjenopprett kjøp**» på skjermen «Premiumversjon» i GateTap.
+
+GateTap bekrefter kjøpet via App Store. Hvis Apple tilbakekaller kjøpet, mister du tilgangen til Premium-funksjonene. De lovfestede rettighetene dine påvirkes ikke.
 
 ## 2. Ingen tilknytning
 GateTap er en uavhengig applikasjon og er ikke tilknyttet, godkjent av eller koblet til noen maskinvareprodusent eller tilgangskontrollleverandør.

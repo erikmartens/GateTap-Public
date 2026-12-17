@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Uvjeti korištenja
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Verzija:** 1.1  
-**Zadnje ažuriranje:** 2026-04-27
+**Verzija:** 1.2  
+**Zadnje ažuriranje:** 2026-12-17
 
 ## 1. Pregled
 GateTap ("Aplikacija") pruža mobilno sučelje za interakciju s lokalno hostiranim sustavima kontrole pristupa putem vaše lokalne mreže.
+
+## 1a. GateTap Premium i naplata putem trgovine App Store
+Premium verziju aplikacije GateTap možete otključati jednokratnom kupnjom bez ponavljajućih naknada. Prije potvrde kupnje u trgovini App Store prikazuju se cijena i uvjeti kupnje. Apple naplaćuje iznos putem načina plaćanja povezanog s vašim Apple računom.
+
+Da biste [obnovili kupnju](https://support.apple.com/108096), prijavite se na isti Apple račun koji ste upotrijebili za kupnju. Na zaslonu „Premium verzija” u aplikaciji GateTap dodirnite „**Obnovi kupnje**”.
+
+GateTap provjerava kupnju putem trgovine App Store. Ako Apple opozove kupnju, gubite pristup Premium značajkama. To ne utječe na vaša zakonska prava.
 
 ## 2. Nema veze
 GateTap je neovisna aplikacija i nije povezana s bilo kojim proizvođačem hardvera ili pružateljem kontrole pristupa, nije odobrena niti povezana s njim.

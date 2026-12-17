@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Kullanım Koşulları
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Sürüm:** 1.1  
-**Son güncelleme:** 2026-04-27
+**Sürüm:** 1.2  
+**Son güncelleme:** 2026-12-17
 
 ## 1. Genel Bakış
 GateTap ("Uygulama"), yerel ağınız üzerinden yerel olarak barındırılan erişim kontrol sistemleriyle etkileşim kurmak için bir mobil arayüz sağlar.
+
+## 1a. GateTap Premium ve App Store üzerinden ödeme
+GateTap’in Premium sürümünü tek seferlik bir satın almayla açabilirsiniz. Düzenli ücret alınmaz. App Store, satın alma işlemini onaylamanızdan önce fiyatı ve satın alma koşullarını gösterir. Apple, ücreti Apple Hesabınıza bağlı ödeme yöntemiyle tahsil eder.
+
+[Satın alma işleminizi geri yüklemek](https://support.apple.com/108096) için satın alma sırasında kullandığınız Apple Hesabı ile giriş yapın. GateTap’te “Premium Sürüm” ekranında “**Satın Alımları Geri Yükle**” seçeneğine dokunun.
+
+GateTap, satın alma işleminizi App Store üzerinden doğrular. Apple satın alma işlemini iptal ederse Premium özelliklerine erişiminiz sona erer. Yasal haklarınız saklıdır.
 
 ## 2. Bağlantı Yok
 GateTap bağımsız bir uygulamadır ve herhangi bir donanım üreticisine veya erişim kontrol sağlayıcısına bağlı değildir, bunlar tarafından desteklenmez veya bunlarla bağlantılı değildir.

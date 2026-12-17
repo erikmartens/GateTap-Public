@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Syarat Penggunaan
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Versi:** 1.1  
-**Terakhir dikemas kini:** 2026-04-27
+**Versi:** 1.2  
+**Terakhir dikemas kini:** 2026-12-17
 
 ## 1. Gambaran keseluruhan
 GateTap ("Apl") menyediakan antara muka mudah alih untuk berinteraksi dengan sistem kawalan akses yang dihoskan secara tempatan melalui rangkaian tempatan anda.
+
+## 1a. GateTap Premium dan pengebilan melalui App Store
+Anda boleh membuka kunci versi Premium GateTap dengan pembelian sekali sahaja tanpa caj berulang. App Store memaparkan harga dan syarat pembelian sebelum anda mengesahkan pembelian. Apple mengenakan caj pada kaedah pembayaran yang dikaitkan dengan Akaun Apple anda.
+
+Untuk [memulihkan pembelian](https://support.apple.com/108096), daftar masuk dengan Akaun Apple yang sama seperti yang anda gunakan semasa membuat pembelian. Pada skrin “Versi Premium” dalam GateTap, ketik “**Pulihkan Pembelian**”.
+
+GateTap mengesahkan pembelian anda melalui App Store. Jika Apple membatalkan pembelian tersebut, akses anda kepada ciri Premium akan tamat. Hak anda di sisi undang-undang tidak terjejas.
 
 ## 2. Tiada Gabungan
 GateTap ialah aplikasi bebas dan tidak bergabung dengan, disokong oleh, atau disambungkan kepada mana-mana pengeluar perkakasan atau pembekal kawalan akses.

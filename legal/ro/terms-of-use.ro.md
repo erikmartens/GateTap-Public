@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Termeni de utilizare
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Versiune:** 1.1  
-**Ultima actualizare:** 2026-04-27
+**Versiune:** 1.2  
+**Ultima actualizare:** 2026-12-17
 
 ## 1. Prezentare generală
 GateTap ("aplicația") oferă o interfață mobilă pentru a interacționa cu sistemele de control al accesului găzduite local prin rețeaua dvs. locală.
+
+## 1a. GateTap Premium și plata prin App Store
+Puteți debloca versiunea Premium a aplicației GateTap printr-o achiziție unică, fără costuri recurente. App Store afișează prețul și condițiile de cumpărare înainte de confirmare. Apple încasează suma prin metoda de plată asociată contului dvs. Apple.
+
+Pentru a [restaura achiziția](https://support.apple.com/108096), autentificați-vă cu același cont Apple pe care l-ați folosit la cumpărare. Pe ecranul „Versiunea Premium” din GateTap, apăsați pe „**Restaurați achizițiile**”.
+
+GateTap verifică achiziția prin App Store. Dacă Apple revocă achiziția, pierdeți accesul la funcțiile Premium. Drepturile dvs. legale nu sunt afectate.
 
 ## 2. Fără afiliere
 GateTap este o aplicație independentă și nu este afiliată, aprobată de sau conectată la niciun producător de hardware sau furnizor de control al accesului.

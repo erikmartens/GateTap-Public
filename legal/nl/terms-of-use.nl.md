@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Gebruiksvoorwaarden
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Versie:** 1.1  
-**Laatst bijgewerkt:** 27-04-2026
+**Versie:** 1.2  
+**Laatst bijgewerkt:** 17-12-2026
 
 ## 1. Overzicht
 GateTap ("de app") biedt een mobiele interface voor interactie met lokaal gehoste toegangscontrolesystemen via uw lokale netwerk.
+
+## 1a. GateTap Premium en betaling via de App Store
+U kunt de Premiumversie van GateTap ontgrendelen met een eenmalige aankoop. Er zijn geen terugkerende kosten. Voordat u de aankoop bevestigt, toont de App Store de prijs en de aankoopvoorwaarden. Apple brengt het bedrag in rekening via de betaalmethode die aan uw Apple Account is gekoppeld.
+
+Om [uw aankoop te herstellen](https://support.apple.com/108096), logt u in met dezelfde Apple Account die u voor de aankoop hebt gebruikt. Tik in GateTap op het scherm ‘Premiumversie’ op ‘**Herstel aankopen**’.
+
+GateTap verifieert uw aankoop via de App Store. Als Apple de aankoop intrekt, vervalt uw toegang tot de Premiumfuncties. Uw wettelijke rechten blijven ongewijzigd.
 
 ## 2. Geen aansluiting
 GateTap is een onafhankelijke applicatie en is niet gelieerd aan, onderschreven door of verbonden met enige hardwarefabrikant of toegangscontroleprovider.

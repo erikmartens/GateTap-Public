@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # 使用條款
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**版本:** 1.1  
-**最後更新:** 2026-04-27
+**版本:** 1.2  
+**最後更新:** 2026-12-17
 
 ## 1. 概述
 GateTap（「本 App」）提供一個行動介面，用於透過你的本地網路與本機託管的門禁控制系統互動。
+
+## 1a. GateTap 進階版與 App Store 付款
+你只需一次購買即可解鎖 GateTap 進階版，無須定期付費。確認購買前，App Store 會顯示價格和購買條款。Apple 會透過與你的 Apple 帳號連結的付款方式收費。
+
+如需[恢復購買項目](https://support.apple.com/108096)，請使用購買時所用的 Apple 帳號登入，然後在 GateTap 的「進階版」畫面點一下「**恢復購買項目**」。
+
+GateTap 會透過 App Store 驗證你的購買紀錄。如果 Apple 撤銷該筆購買，你將無法繼續使用進階版功能。你的法定權利不受影響。
 
 ## 2. 無關聯關係
 GateTap 是獨立應用程式，不隸屬於、未獲背書，也不與任何硬體製造商或門禁控制服務提供者存在關聯。
