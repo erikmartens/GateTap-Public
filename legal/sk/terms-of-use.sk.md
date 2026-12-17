@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Podmienky používania
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Verzia:** 1.1  
-**Posledná aktualizácia:** 27.04.2026
+**Verzia:** 1.2  
+**Posledná aktualizácia:** 17.12.2026
 
 ## 1. Prehľad
 GateTap (ďalej len „aplikácia“) poskytuje mobilné rozhranie na interakciu s lokálne hosťovanými systémami riadenia prístupu prostredníctvom vašej lokálnej siete.
+
+## 1a. GateTap Premium a platba cez App Store
+Prémiovú verziu aplikácie GateTap môžete odomknúť jednorazovým nákupom bez pravidelných poplatkov. Pred potvrdením nákupu sa v App Store zobrazí cena a podmienky nákupu. Apple vám sumu zaúčtuje pomocou spôsobu platby priradeného k vášmu Apple účtu.
+
+Ak chcete [obnoviť nákup](https://support.apple.com/108096), prihláste sa do toho istého Apple účtu, ktorý ste použili pri nákupe. V aplikácii GateTap na obrazovke „Prémiová verzia“ klepnite na „**Obnoviť nákupy**“.
+
+GateTap overuje nákup cez App Store. Ak Apple nákup zruší, stratíte prístup k prémiovým funkciám. Vaše zákonné práva tým nie sú dotknuté.
 
 ## 2. Bez pridruženia
 GateTap je nezávislá aplikácia a nie je prepojená so žiadnym výrobcom hardvéru ani poskytovateľom riadenia prístupu, nie je ním podporovaná ani k nemu nie je pripojená.

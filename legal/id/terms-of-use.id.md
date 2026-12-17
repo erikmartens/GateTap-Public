@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Ketentuan Penggunaan
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Versi:** 1.1  
-**Terakhir diperbarui:** 27-04-2026
+**Versi:** 1.2  
+**Terakhir diperbarui:** 17-12-2026
 
 ## 1. Ikhtisar
 GateTap ("Aplikasi") menyediakan antarmuka seluler untuk berinteraksi dengan sistem kontrol akses yang dihosting secara lokal melalui jaringan lokal Anda.
+
+## 1a. GateTap Premium dan penagihan melalui App Store
+Anda dapat membuka versi Premium GateTap dengan sekali pembelian tanpa biaya berulang. App Store menampilkan harga dan ketentuan pembelian sebelum Anda mengonfirmasi pembelian. Apple membebankan biaya ke metode pembayaran yang terhubung dengan Akun Apple Anda.
+
+Untuk [memulihkan pembelian](https://support.apple.com/108096), masuk dengan Akun Apple yang sama dengan yang Anda gunakan saat membeli. Pada layar “Versi Premium” di GateTap, ketuk “**Pulihkan Pembelian**”.
+
+GateTap memverifikasi pembelian Anda melalui App Store. Jika Apple mencabut pembelian tersebut, akses Anda ke fitur Premium berakhir. Hak Anda berdasarkan hukum tetap berlaku.
 
 ## 2. Tidak Ada Afiliasi
 GateTap adalah aplikasi independen dan tidak berafiliasi dengan, didukung oleh, atau terhubung dengan produsen perangkat keras atau penyedia kontrol akses mana pun.

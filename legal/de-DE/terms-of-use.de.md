@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Nutzungsbedingungen
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Version:** 1.1  
-**Zuletzt aktualisiert:** 2026-04-27
+**Version:** 1.2  
+**Zuletzt aktualisiert:** 2026-12-17
 
 ## 1. Überblick
 GateTap ("die App") stellt eine mobile Benutzeroberfläche bereit, um lokal gehostete Zutrittskontrollsysteme über Ihr lokales Netzwerk zu steuern.
+
+## 1a. GateTap Premium und Abrechnung über den App Store
+Sie können die Premium-Version von GateTap mit einem einmaligen Kauf freischalten. Es fallen keine wiederkehrenden Gebühren an. Der App Store zeigt Ihnen den Preis und die Kaufbedingungen vor der Bestätigung an. Apple belastet die in Ihrem Apple Account hinterlegte Zahlungsmethode.
+
+Um [Ihren Kauf wiederherzustellen](https://support.apple.com/108096), melden Sie sich mit dem Apple Account an, den Sie für den Kauf verwendet haben. Tippen Sie in GateTap auf der Seite „Premium-Version“ auf „**Käufe wiederherstellen**“.
+
+GateTap prüft Ihren Kauf über den App Store. Wenn Apple den Kauf widerruft, endet Ihr Zugriff auf die Premium-Funktionen. Ihre gesetzlichen Rechte bleiben unberührt.
 
 ## 2. Keine Verbindung zu Herstellern
 GateTap ist eine unabhängige Anwendung und steht in keiner Verbindung zu Herstellern oder Anbietern von Zutrittskontrollsystemen.

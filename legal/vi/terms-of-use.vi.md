@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 #Điều khoản sử dụng
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Phiên bản:** 1.1  
-**Cập nhật lần cuối:** 2026-04-27
+**Phiên bản:** 1.2  
+**Cập nhật lần cuối:** 2026-12-17
 
 ## 1. Tổng quan
 GateTap ("Ứng dụng") cung cấp giao diện di động để tương tác với các hệ thống kiểm soát truy cập được lưu trữ cục bộ thông qua mạng cục bộ của bạn.
+
+## 1a. GateTap Premium và thanh toán qua App Store
+Bạn có thể mở khóa phiên bản Premium của GateTap bằng cách mua một lần mà không phải trả phí định kỳ. App Store hiển thị giá và điều kiện mua trước khi bạn xác nhận. Apple thu phí qua phương thức thanh toán liên kết với Tài khoản Apple của bạn.
+
+Để [khôi phục giao dịch mua](https://support.apple.com/108096), hãy đăng nhập bằng đúng Tài khoản Apple mà bạn đã dùng để mua. Trên màn hình “Phiên bản Premium” của GateTap, hãy chạm vào “**Khôi phục giao dịch mua**”.
+
+GateTap xác minh giao dịch mua qua App Store. Nếu Apple thu hồi giao dịch mua, bạn sẽ mất quyền truy cập các tính năng Premium. Điều này không ảnh hưởng đến các quyền của bạn theo luật định.
 
 ## 2. Không liên kết
 GateTap là một ứng dụng độc lập và không được liên kết, xác nhận hoặc kết nối với bất kỳ nhà sản xuất phần cứng hoặc nhà cung cấp kiểm soát truy cập nào.

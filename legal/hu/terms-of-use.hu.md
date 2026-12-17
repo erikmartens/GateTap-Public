@@ -1,8 +1,8 @@
 <!--
 Generated from GateTap app legal JSON.
 Do not edit manually.
-Version: 1.1
-Last updated: 2026-04-27
+Version: 1.2
+Last updated: 2026-12-17
 -->
 
 # Felhasználási feltételek
@@ -16,11 +16,18 @@ Last updated: 2026-04-27
 
 
 
-**Verzió:** 1.1  
-**Utolsó frissítés:** 2026-04-27
+**Verzió:** 1.2  
+**Utolsó frissítés:** 2026-12-17
 
 ## 1. Áttekintés
 A GateTap ("az alkalmazás") mobil interfészt biztosít a helyi hálózaton keresztül helyileg üzemeltetett beléptetőrendszerekkel való interakcióhoz.
+
+## 1a. GateTap Premium és számlázás az App Store-ban
+A GateTap prémium verzióját egyszeri vásárlással, ismétlődő díjak nélkül oldhatja fel. Az App Store a vásárlás megerősítése előtt megjeleníti az árat és a vásárlási feltételeket. Az Apple az Ön Apple-fiókjához társított fizetési módot terheli meg.
+
+A [vásárlás visszaállításához](https://support.apple.com/108096) jelentkezzen be a vásárláskor használt Apple-fiókkal. A GateTap „Prémium verzió” képernyőjén koppintson a „**Vásárlások visszaállítása**” lehetőségre.
+
+A GateTap az App Store-on keresztül ellenőrzi a vásárlást. Ha az Apple visszavonja a vásárlást, megszűnik a hozzáférése a prémium funkciókhoz. Ez nem érinti az Ön törvényben biztosított jogait.
 
 ## 2. Nincs kapcsolat
 A GateTap egy független alkalmazás, amely nem áll kapcsolatban, nem támogat semmilyen hardvergyártót vagy hozzáférés-felügyeleti szolgáltatót, és nem kapcsolódik hozzájuk.
